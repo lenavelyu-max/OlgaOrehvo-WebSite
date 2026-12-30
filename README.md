@@ -15,7 +15,4 @@ source-original/  исходные файлы без изменений, для 
 
 ## Картинки
 
-Папка `images/` теперь уже содержит все фото дипломов и сертификатов (63 файла).
-Не хватает только фото для блока «Фотоальбом» и пары служебных картинок — положите их в `images/` под такими именами:
-`desk.jpg`, `rea-students.jpg`, `ws2016-ploshchadka.jpg`, `ws2016-stol-ekspertov.jpg`, `ws2016-torzhestvo.jpg`,
-`ws2018-gruppa-bolshoi-palets.jpg`, `ws2018-gruppa.jpg`, `ws2018-kukhta-diplom.jpg`, `ws2020-oblast-diplomy.jpg`, `embedded-01.webp`.
+Папка `images/` теперь уже содержит все фото дипломов и сертификатов (+-126 файлов).
