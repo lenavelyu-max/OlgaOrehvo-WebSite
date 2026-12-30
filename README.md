@@ -8,8 +8,8 @@ images/           ВСЕ картинки сайта, кроме футера �
 footer/
   footer.css      стили футера (все селекторы ограничены #site-footer)
   footer.js       скрипты футера
-  photo.jpg       фото в футере (нужно положить)
-  BackGround.svg  фон футера (нужно положить)
+  photo.jpg       фото в футере 
+  BackGround.svg  фон футера 
 source-original/  исходные файлы без изменений, для сверки
 ```
 
